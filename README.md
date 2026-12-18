@@ -1,5 +1,7 @@
 # Spinnerr
 
+[![CI](https://github.com/alliecatowo/spinnerr/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/spinnerr/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 An ambient music player for a second screen. A generative vinyl record spins with the album you are playing, drawn in real time with p5.js from the audio itself, next to a clock and your upcoming events.
 
 Live: [spinnerr-app.web.app](https://spinnerr-app.web.app)
